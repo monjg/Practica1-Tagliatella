@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Tagliatella — Cocina Italiana Honesta</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Scroll progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Lightbox -->
+  <div class="lightbox-overlay" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar">&times;</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent position-fixed w-100 top-0 start-0">
+    <div class="container">
+      <a class="navbar-brand-text" href="index.html">La Tagliatella</a>
+
+      <button class="navbar-toggler border-0" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="carta.html">La Carta</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="reserva.html">Reserva</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero hero-1">
+    <div class="container hero-content">
+      <div class="hero-badge">Madrid · Desde 1998</div>
+      <h1 class="display-title">COMO<br>NUNCA<br>ANTES</h1>
+      <p class="hero-sub">Cocina italiana honesta, ingredientes reales y recetas con historia.</p>
+      <div class="mt-4 d-flex flex-wrap gap-3">
+        <a href="carta.html" class="btn-tag">Ver la Carta</a>
+        <a href="reserva.html" class="btn-tag-outline">Reservar Mesa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Feature Strip ── -->
+  <section class="features-strip">
+    <div class="container">
+      <div class="row g-4 justify-content-center">
+        <div class="col-6 col-md-4 fade-up">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <img src="img/iconoT1.png" alt="Icono de pasta">
+            </div>
+            <h5>Cocina Honesta</h5>
+            <p>Sin atajos, sin conservantes.<br>Solo técnica y sabor.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 fade-up">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <img src="img/iconoT2.png" alt="Icono de ingredientes">
+            </div>
+            <h5>Ingredientes Frescos</h5>
+            <p>Proveedores locales y<br>productos de temporada.</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 fade-up">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <img src="img/iconoT3.png" alt="Icono de historia">
+            </div>
+            <h5>Recetas con Historia</h5>
+            <p>Tradición italiana transmitida<br>de generación en generación.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── About / Historia ── -->
+  <section class="about-block">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 fade-up">
+          <span class="about-label">Nuestra Historia</span>
+          <h2>Cada plato<br><em>cuenta una historia</em></h2>
+          <p class="mt-3">
+            Desde 1998 cocinamos con la misma pasión del primer día. 
+            Nuestras recetas nacen en el corazón de Italia y llegan a tu mesa 
+            con un compromiso absoluto con la calidad y el sabor auténtico.
+          </p>
+          <p class="mt-3">
+            Elaboramos diariamente nuestra pasta fresca, escogemos los mejores 
+            tomates San Marzano y curamos cada detalle para que tu experiencia 
+            sea única e irrepetible.
+          </p>
+          <a href="nosotros.html" class="btn-tag mt-4">Saber Más</a>
+        </div>
+        <div class="col-lg-6 fade-up">
+          <div class="img-stack">
+            <img class="img-back" src="img/resto1.jpg" alt="Interior del restaurante">
+            <img class="img-front" src="img/queso.jpg" alt="Ingredientes frescos">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Video section ── -->
+  <section style="background: var(--marron); padding: 4rem 0;">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10 fade-up text-center">
+          <span class="about-label" style="color: var(--tostado);">Ver más</span>
+          <h2 class="section-title mb-4" style="color: var(--crema);">La experiencia en vídeo</h2>
+          <div class="ratio ratio-16x9" style="border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg);">
+            <iframe
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0&modestbranding=1"
+              title="La Tagliatella — Experiencia gastronómica"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Carousel 3D ── -->
+  <section class="carousel-section">
+    <div class="container mb-4 fade-up text-center">
+      <span class="about-label" style="color: var(--tostado);">Nuestros platos</span>
+      <h2 class="section-title" style="color: var(--crema);">Arrastra para explorar</h2>
+    </div>
+    <div class="carousel-3d">
+      <div class="carousel-item-3d"><img src="img/c1.jpg" alt="Plato 1"></div>
+      <div class="carousel-item-3d"><img src="img/c2.jpg" alt="Plato 2"></div>
+      <div class="carousel-item-3d"><img src="img/c3.jpg" alt="Plato 3"></div>
+      <div class="carousel-item-3d"><img src="img/c4.jpg" alt="Plato 4"></div>
+      <div class="carousel-item-3d"><img src="img/c5.jpg" alt="Plato 5"></div>
+      <div class="carousel-item-3d"><img src="img/c6.jpg" alt="Plato 6"></div>
+      <div class="carousel-item-3d"><img src="img/c7.jpg" alt="Plato 7"></div>
+    </div>
+  </section>
+
+  <!-- ── Servicios ── -->
+  <section class="services-section">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <span class="about-label">Lo que ofrecemos</span>
+        <h2 class="section-title">Nuestros Servicios</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 fade-up">
+          <div class="service-card">
+            <img src="img/domicilio.jpg" alt="Comida a domicilio">
+            <div class="card-body">
+              <h5>Comida a Domicilio</h5>
+              <p>Lleva la experiencia gourmet a tu casa con entrega rápida y segura en toda la ciudad.</p>
+              <a href="carta.html" class="btn-tag mt-3" style="font-size: .78rem; padding: .6rem 1.4rem;">Ver Carta</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 fade-up">
+          <div class="service-card">
+            <img src="img/eventos.jpg" alt="Eventos privados">
+            <div class="card-body">
+              <h5>Eventos Privados</h5>
+              <p>Organizamos cenas y eventos exclusivos con menús personalizados para cada ocasión.</p>
+              <a href="reserva.html" class="btn-tag mt-3" style="font-size: .78rem; padding: .6rem 1.4rem;">Solicitar Info</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 fade-up">
+          <div class="service-card">
+            <img src="img/clases.jpg" alt="Clases de cocina">
+            <div class="card-body">
+              <h5>Clases de Cocina</h5>
+              <p>Aprende de nuestros chefs y descubre los secretos culinarios de la cocina italiana auténtica.</p>
+              <a href="reserva.html" class="btn-tag mt-3" style="font-size: .78rem; padding: .6rem 1.4rem;">Apuntarse</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Reseñas ── -->
+  <section class="reviews-section">
+    <div class="container">
+      <div class="text-center mb-5 fade-up">
+        <span class="about-label">Opiniones</span>
+        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-5 fade-up">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>La pasta fresca es una maravilla. Se nota que la hacen a diario. He estado en muchos restaurantes italianos en Madrid y este es, sin duda, el mejor.</p>
+            <div class="reviewer">— María G., Madrid</div>
+          </div>
+        </div>
+        <div class="col-md-5 fade-up">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>Una experiencia culinaria única. El ambiente es acogedor, el equipo es muy profesional y cada plato es una obra de arte. Volvemos siempre.</p>
+            <div class="reviewer">— Juan P., Madrid</div>
+          </div>
+        </div>
+        <div class="col-md-5 fade-up">
+          <div class="review-card">
+            <div class="stars">★★★★☆</div>
+            <p>Reservamos para un evento familiar y superó todas las expectativas. El menú personalizado fue perfecto. Muy recomendable para celebraciones.</p>
+            <div class="reviewer">— Lucía M., Pozuelo</div>
+          </div>
+        </div>
+        <div class="col-md-5 fade-up">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>La carbonara es la más auténtica que he probado fuera de Roma. Ingredientes de calidad excepcional. El servicio, impecable y cercano.</p>
+            <div class="reviewer">— Carlos R., Majadahonda</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <section class="cta-section fade-up">
+    <div class="container">
+      <h2>Reserva tu mesa hoy</h2>
+      <p>No te pierdas la mejor experiencia gastronómica italiana de Madrid</p>
+      <a href="reserva.html" class="btn-tag-outline">Reservar Ahora</a>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">La Tagliatella</div>
+          <p class="footer-tagline">Cocina italiana honesta. Ingredientes reales. Personas reales.</p>
+          <div class="social-links mt-3">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <div class="footer-heading">Menú</div>
+          <div class="footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="carta.html">La Carta</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="reserva.html">Reserva</a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="footer-heading">Contacto</div>
+          <div class="footer-links">
+            <a href="#">Calle Italia, 4 — Madrid</a>
+            <a href="tel:+34632297654">632 297 654</a>
+            <a href="mailto:tagliatella@madrid.com">tagliatella@madrid.com</a>
+          </div>
+        </div>
+        <div class="col-12 col-lg-3">
+          <div class="footer-heading">Horario</div>
+          <div class="footer-links">
+            <span style="color: rgba(255,249,240,.7); font-size: .9rem; display:block; margin-bottom:.4rem;">Lunes: Cerrado</span>
+            <span style="color: rgba(255,249,240,.7); font-size: .9rem; display:block; margin-bottom:.4rem;">Mar – Vie: 11:00 – 22:00</span>
+            <span style="color: rgba(255,249,240,.7); font-size: .9rem; display:block;">Sáb – Dom: 12:00 – 19:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2024 La Tagliatella · Todos los derechos reservados
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Observer.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

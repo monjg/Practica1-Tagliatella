@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Tagliatella — La Carta</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div id="scroll-progress"></div>
+
+  <!-- Lightbox -->
+  <div class="lightbox-overlay" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Cerrar">&times;</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+  </div>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent position-fixed w-100 top-0 start-0">
+    <div class="container">
+      <a class="navbar-brand-text" href="index.html">La Tagliatella</a>
+      <button class="navbar-toggler border-0" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="carta.html">La Carta</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="reserva.html">Reserva</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero hero-2">
+    <div class="container hero-content">
+      <div class="hero-badge">Pasta · Pizza · Postres</div>
+      <h1 class="display-title">COMER BIEN<br>ES VOLVER</h1>
+      <p class="hero-sub">Nuestra carta, un viaje por la mejor cocina italiana.</p>
+      <a href="#pasta" class="btn-tag mt-4">Ver los platos</a>
+    </div>
+  </section>
+
+
+  <!-- ── Menu: PASTA ── -->
+  <section class="menu-section" id="pasta">
+    <div class="container">
+
+      <div class="text-center fade-up">
+        <span class="about-label">Primer plato</span>
+        <h2 class="menu-category-title">Pasta</h2>
+      </div>
+      <div class="menu-divider"></div>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pasta1.png" alt="Pasta Negra">
+            </div>
+            <div class="dish-name">Pasta Negra</div>
+            <div class="dish-price">12,90 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pasta2.png" alt="Polpette">
+            </div>
+            <div class="dish-name">Polpette</div>
+            <div class="dish-price">10,50 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pasta3.png" alt="Al Mare">
+            </div>
+            <div class="dish-name">Al Mare</div>
+            <div class="dish-price">11,25 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pasta4.png" alt="Carbonara">
+            </div>
+            <div class="dish-name">Carbonara</div>
+            <div class="dish-price">13,00 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pasta5.png" alt="Cremosa">
+            </div>
+            <div class="dish-name">Cremosa</div>
+            <div class="dish-price">12,90 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pasta6.png" alt="Marinara">
+            </div>
+            <div class="dish-name">Marinara</div>
+            <div class="dish-price">10,50 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pasta7.png" alt="Boloñesa">
+            </div>
+            <div class="dish-name">Boloñesa</div>
+            <div class="dish-price">11,25 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pasta8.png" alt="Pesto">
+            </div>
+            <div class="dish-name">Pesto</div>
+            <div class="dish-price">13,00 €</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-5 fade-up">
+        <a href="reserva.html" class="btn-tag">Reservar Mesa</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Menu: PIZZA ── -->
+  <section class="menu-section" id="pizza" style="background: #F5EDE0;">
+    <div class="container">
+
+      <div class="text-center fade-up">
+        <span class="about-label">Del horno de leña</span>
+        <h2 class="menu-category-title">Pizza</h2>
+      </div>
+      <div class="menu-divider"></div>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pizza1.png" alt="Hawaiana">
+            </div>
+            <div class="dish-name">Hawaiana</div>
+            <div class="dish-price">14,90 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pizza2.png" alt="4 Quesos">
+            </div>
+            <div class="dish-name">4 Quesos</div>
+            <div class="dish-price">13,50 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pizza3.png" alt="Funghi">
+            </div>
+            <div class="dish-name">Funghi</div>
+            <div class="dish-price">15,25 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pizza4.png" alt="Pepperoni">
+            </div>
+            <div class="dish-name">Pepperoni</div>
+            <div class="dish-price">12,80 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pizza5.png" alt="Barbacoa">
+            </div>
+            <div class="dish-name">Barbacoa</div>
+            <div class="dish-price">14,90 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pizza6.png" alt="4 Estaciones">
+            </div>
+            <div class="dish-name">4 Estaciones</div>
+            <div class="dish-price">13,50 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pizza7.png" alt="Vegetariana">
+            </div>
+            <div class="dish-name">Vegetariana</div>
+            <div class="dish-price">15,25 €</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-sm-4 col-md-3 fade-up">
+          <div class="dish-card">
+            <div class="dish-img-wrap">
+              <img src="img/pizza8.png" alt="Carnívora">
+            </div>
+            <div class="dish-name">Carnívora</div>
+            <div class="dish-price">12,80 €</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-5 fade-up">
+        <a href="reserva.html" class="btn-tag">Reservar Mesa</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Slideshow Bootstrap (Postres) ── -->
+  <section class="menu-section" id="postres">
+    <div class="container">
+      <div class="text-center fade-up mb-4">
+        <span class="about-label">Para terminar</span>
+        <h2 class="menu-category-title">Postres</h2>
+      </div>
+      <div class="menu-divider"></div>
+
+      <div class="row justify-content-center fade-up">
+        <div class="col-lg-8">
+          <div id="postresCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#postresCarousel" data-bs-slide-to="0" class="active"></button>
+              <button type="button" data-bs-target="#postresCarousel" data-bs-slide-to="1"></button>
+              <button type="button" data-bs-target="#postresCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner rounded-4 overflow-hidden" style="box-shadow: var(--shadow-lg);">
+              <div class="carousel-item active">
+                <img src="img/c1.jpg" class="d-block w-100" alt="Tiramisú" style="height: 400px; object-fit: cover;">
+                <div class="carousel-caption d-block" style="background: rgba(61,43,31,.7); border-radius: .8rem; bottom: 1.5rem;">
+                  <h5 style="font-family: var(--ff-display); font-size: 1.5rem;">Tiramisú Clásico</h5>
+                  <p class="mb-0">6,50 €</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/c2.jpg" class="d-block w-100" alt="Panna Cotta" style="height: 400px; object-fit: cover;">
+                <div class="carousel-caption d-block" style="background: rgba(61,43,31,.7); border-radius: .8rem; bottom: 1.5rem;">
+                  <h5 style="font-family: var(--ff-display); font-size: 1.5rem;">Panna Cotta</h5>
+                  <p class="mb-0">5,90 €</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/c3.jpg" class="d-block w-100" alt="Cannoli" style="height: 400px; object-fit: cover;">
+                <div class="carousel-caption d-block" style="background: rgba(61,43,31,.7); border-radius: .8rem; bottom: 1.5rem;">
+                  <h5 style="font-family: var(--ff-display); font-size: 1.5rem;">Cannoli Siciliani</h5>
+                  <p class="mb-0">6,90 €</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#postresCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#postresCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">La Tagliatella</div>
+          <p class="footer-tagline">Cocina italiana honesta. Ingredientes reales. Personas reales.</p>
+          <div class="social-links mt-3">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <div class="footer-heading">Menú</div>
+          <div class="footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="carta.html">La Carta</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="reserva.html">Reserva</a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="footer-heading">Contacto</div>
+          <div class="footer-links">
+            <a href="#">Calle Italia, 4 — Madrid</a>
+            <a href="tel:+34632297654">632 297 654</a>
+            <a href="mailto:tagliatella@madrid.com">tagliatella@madrid.com</a>
+          </div>
+        </div>
+        <div class="col-12 col-lg-3">
+          <div class="footer-heading">Horario</div>
+          <div class="footer-links">
+            <span style="color:rgba(255,249,240,.7);font-size:.9rem;display:block;margin-bottom:.4rem;">Lunes: Cerrado</span>
+            <span style="color:rgba(255,249,240,.7);font-size:.9rem;display:block;margin-bottom:.4rem;">Mar – Vie: 11:00 – 22:00</span>
+            <span style="color:rgba(255,249,240,.7);font-size:.9rem;display:block;">Sáb – Dom: 12:00 – 19:00</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2024 La Tagliatella · Todos los derechos reservados</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/Observer.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
